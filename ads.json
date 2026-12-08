@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "updated": "2026-12-08",
+  "_notes": [
+    "هذا الملف يُرفع إلى مستودع GitHub عام (مثل: house-ads) في جذر المستودع، ويصير رابطه:",
+    "https://cdn.jsdelivr.net/gh/USERNAME/house-ads@main/ads.json",
+    "ضع الرابط في HouseAdsConfig.ADS_JSON_URL داخل المشروع.",
+    "language: لغة التطبيق المستهدفة (ليست لغة الجهاز) — ar أو en أو hi... أو global للكل. تعدد لغات بفاصلة: ar,en",
+    "country: الدولة برمز ISO (YE, SA...) أو GLOBAL. تعدد دول بفاصلة: YE,SA,EG. عند التعارض تكون الأولوية للمنطقة على اللغة.",
+    "cpm: 1 = يقفز إعلانك فوق كل الشبكات في المنطقة/اللغة المستهدفة. 0 = احتياطي أخير عند No-Fill فقط.",
+    "priority: ترتيب يدوي بين الإعلانات المتساوية (أصغر = أعلى).",
+    "durationSec: اختياري — تجاوز المدة الافتراضية (البيني: 5 ثوانٍ، المكافأة: عشوائي 15-30). null = الافتراضي.",
+    "bannerStyle: للبنر فقط — compact (أيقونة + نص + زر) أو image (صورة كاملة بشريط سفلي متدرج).",
+    "mediaType: image أو video. الحد الأقصى لحجم أي ملف عبر jsDelivr هو 20MB — اضغط الفيديو 720p MP4.",
+    "urls: يُفتح الرابط حسب متجر الجهاز (huawei ثم amazon ثم google) وإلا default — وقد يكون صفحة YouTube أو فيسبوك أو أي موقع تجاري.",
+    "استبدل USERNAME وروابط الوسائط وعناوين الإعلانات بمحتواك الحقيقي قبل الرفع."
+  ],
+  "banners": [
+    {
+      "id": "banner_ar_ye_01",
+      "bannerStyle": "compact",
+      "targeting": { "language": "ar", "country": "YE", "cpm": 1, "priority": 10 },
+      "mediaUrl": "https://github.com/pt14u/house-ads/blob/main/ad_ar_guaranteed1.png",
+      "iconUrl": "null",
+      "title": "مضمون للتسوق",
+      "subtitle": "تسوّق في مملكتك و اكتشف أحدث السلع",
+      "ctaText": "تثبيت",
+      "durationSec": null,
+      "urls": {
+        "google": null,
+        "huawei": "https://appgallery.huawei.com/app/C117093705",
+        "amazon": null,
+        "default": "https://appgallery.huawei.com/app/C117093705"
+      }
+    },
+    {
+      "id": "banner_global_02",
+      "bannerStyle": "image",
+      "targeting": { "language": "global", "country": "GLOBAL", "cpm": 0, "priority": 50 },
+      "mediaUrl": "https://github.com/pt14u/house-ads/blob/main/ad_ar_guaranteed7.png",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/USERNAME/house-ads@main/assets/icon_02.png",
+      "title": "مضمون للتسوق",
+      "subtitle": "تسوّق في مملكتك و اكتشف أحدث السلع",
+      "ctaText": "تثبيت",
+      "durationSec": null,
+      "urls": {
+        "google": null,
+        "huawei": "https://appgallery.huawei.com/app/C117093705",
+        "amazon": null,
+        "default": "https://appgallery.huawei.com/app/C117093705"
+      }
+    }
+  ],
+  "interstitials": [
+    {
+      "id": "interstitial_ar_ye_01",
+      "mediaType": "image",
+      "targeting": { "language": "ar", "country": "YE,SA,EG", "cpm": 1, "priority": 10 },
+      "mediaUrl": "https://cdn.jsdelivr.net/github.com/pt14u/house-ads/blob/main/nooni_ai_music_generation.mp4",
+      "iconUrl": "https://cdn.jsdelivr.net/github.com/pt14u/house-ads/blob/main/ic_launcher_nooniai_official.png",
+      "title": "Nooni AI",
+      "subtitle": "إكتشف بنفسك قدرات الذكاء الاصطناعي و تعرف على إمكانياته الهائلة",
+      "ctaText": "قريباً",
+      "durationSec": null,
+      "urls": {
+        "google": null,
+        "huawei": null,
+        "amazon": null,
+        "default": "https://nooni.gt.tc/download.html"
+      }
+    },
+    {
+      "id": "interstitial_global_02",
+      "mediaType": "video",
+      "targeting": { "language": "global", "country": "GLOBAL", "cpm": 0, "priority": 50 },
+      "mediaUrl": "https://cdn.jsdelivr.net/github.com/pt14u/house-ads/blob/main/ai_photo_enhancer_video_ad_1.mp4",
+      "iconUrl": "https://cdn.jsdelivr.net/github.com/pt14u/house-ads/blob/main/ico_aiphotoenhancer.png",
+      "title": "AI Photo Enhancer",
+      "subtitle": "One click to dicover the power of AI",
+      "ctaText": "Install",
+      "durationSec": null,
+      "urls": {
+        "google": null,
+        "huawei": https://appgallery.huawei.com/app/C117093705,
+        "amazon": null,
+        "default": "https://appgallery.huawei.com/app/C117093705"
+      }
+    }
+  ],
+  "rewarded": [
+    {
+      "id": "rewarded_ar_ye_01",
+      "mediaType": "video",
+      "targeting": { "language": "ar", "country": "YE", "cpm": 1, "priority": 10 },
+      "mediaUrl": "https://cdn.jsdelivr.net/github.com/pt14u/house-ads/blob/main/nooni_ai_documents_generation.mp4",
+      "iconUrl": "https://cdn.jsdelivr.net/github.com/pt14u/house-ads/blob/main/ic_launcher_nooniai_official.png",
+      "title": "Nooni AI",
+      "subtitle": "Dicover the power of AI",
+      "ctaText": "comming soonً",
+      "durationSec": null,
+      "urls": {
+        "google": null,
+        "huawei": null,
+        "amazon": null,
+        "default": "https://nooni.gt.tc/download.html"
+      }
+    },
+    {
+      "id": "rewarded_global_02",
+      "mediaType": "image",
+      "targeting": { "language": "global", "country": "GLOBAL", "cpm": 0, "priority": 50 },
+      "mediaUrl": "https://cdn.jsdelivr.net/github.com/pt14u/house-ads/blob/main/nooni_ai_documents_generation.mp4",
+      "iconUrl": "https://cdn.jsdelivr.net/github.com/pt14u/house-ads/blob/main/ic_launcher_nooniai_official.png",
+      "title": "Nooni AI",
+      "subtitle": "Dicover the power of AI",
+      "ctaText": "Comming soon",
+      "durationSec": null,
+      "urls": {
+        "google": null,
+        "huawei": null,
+        "amazon": null,
+        "default": "https://nooni.gt.tc/download.html"
+      }
+    }
+  ]
+}
