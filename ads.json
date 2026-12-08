@@ -20,7 +20,7 @@
       "id": "banner_ar_ye_01",
       "bannerStyle": "compact",
       "targeting": { "language": "ar", "country": "YE", "cpm": 1, "priority": 10 },
-      "mediaUrl": "https://github.com/pt14u/house-ads/blob/main/ad_ar_guaranteed1.png",
+      "mediaUrl": "https://jsdelivr.net/github.com/pt14u/house-ads/blob/main/ad_ar_guaranteed1.png",
       "iconUrl": "null",
       "title": "مضمون للتسوق",
       "subtitle": "تسوّق في مملكتك و اكتشف أحدث السلع",
@@ -54,7 +54,7 @@
   "interstitials": [
     {
       "id": "interstitial_ar_ye_01",
-      "mediaType": "image",
+      "mediaType": "video",
       "targeting": { "language": "ar", "country": "YE,SA,EG", "cpm": 1, "priority": 10 },
       "mediaUrl": "https://cdn.jsdelivr.net/github.com/pt14u/house-ads/blob/main/nooni_ai_music_generation.mp4",
       "iconUrl": "https://cdn.jsdelivr.net/github.com/pt14u/house-ads/blob/main/ic_launcher_nooniai_official.png",
@@ -81,7 +81,7 @@
       "durationSec": null,
       "urls": {
         "google": null,
-        "huawei": https://appgallery.huawei.com/app/C117093705,
+        "huawei": "https://appgallery.huawei.com/app/C117093705",
         "amazon": null,
         "default": "https://appgallery.huawei.com/app/C117093705"
       }
@@ -107,7 +107,7 @@
     },
     {
       "id": "rewarded_global_02",
-      "mediaType": "image",
+      "mediaType": "video",
       "targeting": { "language": "global", "country": "GLOBAL", "cpm": 0, "priority": 50 },
       "mediaUrl": "https://cdn.jsdelivr.net/github.com/pt14u/house-ads/blob/main/nooni_ai_documents_generation.mp4",
       "iconUrl": "https://cdn.jsdelivr.net/github.com/pt14u/house-ads/blob/main/ic_launcher_nooniai_official.png",
